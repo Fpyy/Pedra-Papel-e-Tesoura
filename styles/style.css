@@ -1,0 +1,19 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    font-size: 18px;
+    margin: 0;
+    background-color: aliceblue;
+    color: #474747;
+}
+
+.caixa {
+    color: #2F3A45;
+    text-align: center;
+}
+
+.caixa2 {
+    margin-top: 200px;
+    justify-content:center;
+    display:flex;
+}
